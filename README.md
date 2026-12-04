@@ -51,6 +51,9 @@ optional hybrid lanes.
 | `experiments.py` | Scenarios (baseline + 3 factors), independent replications, Student-t CIs, required replications for an error margin β, paired-t comparisons |
 | `run_analysis.py` | Runs the complete analysis and writes every table to `results/` |
 | `results/` | Analysis outputs (CSV / JSON), see section 6 |
+| `visuals.py` | Q(t)/B(t)/N(t) plots and the 2D animation (`python visuals.py`) |
+| `Toll_Plaza_Project14.ipynb` | Final deliverable notebook: event graph, SimPy code, metrics, plots, CIs, factors, animation |
+| `live_animation.py` | Interactive top-down live animation of the plaza (`python live_animation.py`) |
 | `requirements.txt` | Runtime dependencies (simpy, numpy, pandas, scipy) |
 
 ## 3. Setup & Quick Start
@@ -164,7 +167,7 @@ event-to-code mapping: see `event_graph.md`, sections 6–7).
 |---|---|---|
 | 1. Core simulation & event graph | `config.py`, `arrivals.py`, `lanes.py`, `simulation.py`, event-graph design and diagram | **Completed** |
 | 2. Statistical analysis & experiment design | Replications, scenario comparison (lane configurations, `p_etc`), CIs on wait/time-in-system, time-weighted Q̄/B̄ | **Completed** |
-| 3. Visualization / notebook | Q(t)/B(t) step plots, lane utilization, comparative dashboards from the raw tables | Next |
+| 3. Visualization / notebook | Q(t)/B(t) step plots, scenario comparison, CI/β analysis, 2D animation, final notebook | **Completed** (`Toll_Plaza_Project14.ipynb`, `visuals.py`) |
 
 ## 6. Statistical Analysis (`run_analysis.py`)
 
